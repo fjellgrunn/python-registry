@@ -1,4 +1,10 @@
+[![Fjell Registry · Python. Find a library by role.](https://raw.githubusercontent.com/fjellgrunn/.github/852d51c72c2be6148576036a765d66b113c54f45/art/python-registry.jpg)](https://getfjell.com/registry.html?language=python)
+
+[Field guide](https://getfjell.com/registry.html?language=python) · [Diagram](https://getfjell.com/diagrams.html?language=python#flow-registry) · [Connections](https://getfjell.com/architecture.html?language=python#part-registry) · [Playbook](https://github.com/fjellgrunn/python-registry/blob/cae8657bd393d78ae7a17c924be76a0054dab63a/docs/playbooks.md) · [For agents](https://getfjell.com/agents.html)
+
 # Fjell registry for Python
+
+> Choose a library at runtime. Request the same role in two scopes and verify that each resolves to its own implementation.
 
 **Source preview · Python 3.11+ · Apache-2.0**
 
